@@ -1,0 +1,1 @@
+If you need help with this, feel free to [open a issue](https://github.com/Luna-devv/proxy/issues), send me an [E-Mail](mailto:luna@waya.one) or [join](https://lunish.nl/support) my Discord server.
